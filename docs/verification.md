@@ -12,6 +12,7 @@ not what should work. Keep the "Still needs a hosted check" list honest.
 ## Log
 
 ### 2026-12-04: OpenTofu checks, locally
+
 - `mise run infra:check`: pass (all five tofu test suites, 0 failed)
 - Not checked: the same checks on GitHub (see above)
 
